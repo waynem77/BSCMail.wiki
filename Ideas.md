@@ -6,3 +6,5 @@ These are ideas that I'm mulling around, not yet ready to be made into issues.
 * Volunteer: Perhaps implement a active/inactive flag.  Only active volunteers display in dropdowns.  Both active and inactive volunteers could be edited from the VolunteerManagementFrame.
 * VolunteerManagementFrame: Implement filters.  For instance, "active only", "inactive only", "has a certain role".
 * VolunteerManagementFrame: Implement find feature.
+* Shift/EventFrame: Shift should probably check for Volunteer roles, not EventFrame.
+
