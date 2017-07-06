@@ -38,6 +38,12 @@ JUnit4 can be downloaded for different platforms at https://github.com/junit-tea
 
 Users of Windows can use [Cygwin](https://www.cygwin.com/) for development, which can automatically install Java, Ant, and JUnit4.  Cygwin can be downloaded for Windows systems at https://cygwin.com/install.html.
 
+# What version of Java should I use?
+
+BSCMail is currently written in Java 7.  A future version will be written in Java 8.
+
+BSCMail's primary (only) customer uses it on a Windows 8 machine.  Unfortunately, Swing rendering on Java 8 is sometimes buggy.  (See https://stackoverflow.com/questions/22737535/swing-rendering-appears-broken-in-jdk-1-8-correct-in-jdk-1-7 for a good description.)  However, a workaround has been discovered: running the application with the jvm argument -Dsun.java2d.d3d=false appears to fix the problem.  Thus, conversion of BSCMail to Java 8 may proceed.
+
 # Copyright and licensing
 
 BSCMail is licensed under the (GNU General Public License version 3)[https://www.gnu.org/licenses/gpl-3.0.en.html].
